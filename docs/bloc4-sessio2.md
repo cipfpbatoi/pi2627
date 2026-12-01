@@ -30,8 +30,6 @@ Per cada risc rellevant indiqueu probabilitat, impacte, senyal d'alerta, prevenc
 
 [Pla de proves i desplegament](./imagenes/04/Pla%20de%20proves%20i%20desplegament.png)
 
-Completeu les seccions 5–6 i 8–9 del pla. Prepareu també els esborranys de les seccions 12–15, de `pla-proves.md` i de `pla-desplegament.md` amb el [recurs de control](bloc4-sessio4.md). Les estimacions han d'estar vinculades a tasques; els recursos i costos, a una necessitat; i els riscos, a una acció concreta. El cronograma i les assignacions definitives es completaran en la sessió 3 quan estiguen acordades les dependències i la capacitat.
+[Seguiment i canvis](./imagenes/04/Seguiment%20i%20millora%20del%20projecte.png)
 
-## Comprovació
-
-Si una dependència crítica falla o la capacitat baixa un 25 %, el pla indica què revisar primer?
+Completeu les seccions 5–6 i 8–9 del pla. Prepareu també els esborranys de les seccions 12–15, de `pla-proves.md` i de `pla-desplegament.md`. Les estimacions han d'estar vinculades a tasques; els recursos i costos, a una necessitat; i els riscos, a una acció concreta. El cronograma i les assignacions definitives es completaran en la sessió 3 quan estiguen acordades les dependències i la capacitat.

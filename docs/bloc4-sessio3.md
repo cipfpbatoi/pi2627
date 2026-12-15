@@ -80,6 +80,8 @@ Si no podeu crear o editar el Project per permisos, comuniqueu la incidència al
 
 ## 4. Construïu el diagrama de Gantt
 
+Heu de crear-lo amb **[GanttProject](https://www.ganttproject.biz/free-gantt-chart-software)**. La versió d'escriptori és gratuïta i de codi obert, funciona en Windows, macOS i Linux i no requerix registre ni subscripció. Només useu una ferramenta diferent si el professorat ha autoritzat una adaptació tècnica o d'accessibilitat.
+
 Ordeneu les tasques segons dependències i capacitat. Definiu les fites com a resultats verificables, no com a dates sense producte. Cada iteració ha d'acabar amb un increment o una prova observable i ha de reservar temps per integrar, documentar, provar i corregir.
 
 Cada fila del Gantt ha de mostrar, com a mínim:
@@ -90,7 +92,9 @@ Cada fila del Gantt ha de mostrar, com a mínim:
 - persona responsable;
 - iteració i fita corresponent.
 
-Guardeu el fitxer editable i una exportació fàcil de revisar en `docs/03-planificacio/recursos/`, per exemple `cronograma.gan` i `cronograma.pdf`. Enllaceu-los des de l'apartat **7** del Pla del projecte i expliqueu les dependències o el camí que condiciona la data final.
+Guardeu el fitxer editable com `docs/03-planificacio/recursos/cronograma.gan` i exporteu-lo també com `docs/03-planificacio/recursos/cronograma.pdf`. Enllaceu els dos fitxers des de l'apartat **7** del Pla del projecte i expliqueu les dependències o el camí que condiciona la data final.
+
+GanttProject organitza el calendari per dates i dies de treball. Mantingueu en les issues i en l'apartat 6 les estimacions detallades en hores, i useu el Gantt per distribuir-les entre les sessions o dates lectives disponibles.
 
 Abans de donar-lo per bo, contrasteu-lo amb les hores disponibles de la parella prototipadora. El treball en paral·lel no pot superar la capacitat real i una dependència no pot començar abans que existisca la seua entrada.
 

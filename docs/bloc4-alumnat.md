@@ -13,7 +13,7 @@ Preparareu el [Pla del projecte](bloc4-pla-projecte.md), amb:
 - auditoria d'entrada i línia base acceptada;
 - lliurables, descomposició del treball i tasques executables;
 - dependències, prioritats, estimacions, recursos i responsabilitats;
-- cronograma, fites, iteracions i valoració econòmica;
+- cronograma elaborat amb GanttProject, fites, iteracions i valoració econòmica;
 - permisos, riscos i procediments d'execució;
 - tauler d'issues, criteris de finalització i política de versions;
 - plans de proves, qualitat i desplegament;

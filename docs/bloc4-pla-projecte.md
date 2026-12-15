@@ -36,7 +36,7 @@ La guia «Preparar el control» forma part d'esta sessió. No tanqueu encara el 
 
 ### Checklist concreta de la sessió 3
 
-- revisar **6** i completar **7** amb cronograma, fites i capacitat;
+- revisar **6** i completar **7** amb el Gantt de GanttProject, fites i capacitat;
 - completar **10–11** amb el sistema de treball i la definició de fet;
 - revisar i tancar **12–15**, `pla-proves.md` i `pla-desplegament.md`;
 - completar **16–17**, les issues, les fites, el tauler i les evidències individuals;
@@ -91,7 +91,7 @@ La prova de desplegament i el traspàs estan integrats en esta sessió; no són 
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |
 
-Enllaceu el cronograma o diagrama de dependències i expliqueu el camí o les dependències crítiques.
+Enllaceu `recursos/cronograma.gan`, creat amb GanttProject, i `recursos/cronograma.pdf`. Expliqueu el camí o les dependències crítiques. Les estimacions detallades es mantenen en hores en l'apartat 6; el Gantt les distribuïx entre dates o sessions lectives.
 
 Comproveu que els [mínims dels mòduls](condicions-tecniques.md) tenen tasques, responsables, dependències, temps i punts de prova. La seua presència en el Dossier 2 no substituïx la planificació.
 

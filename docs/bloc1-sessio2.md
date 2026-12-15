@@ -105,7 +105,7 @@ Representeu les tasques en un cronograma o diagrama de Gantt. Ha de mostrar:
 - fites de revisió;
 - temps per a proves, documentació i correccions.
 
-Podeu utilitzar una taula, un full de càlcul o [GanttProject](https://docs.ganttproject.biz/).
+En este curs heu d'utilitzar **[GanttProject](https://www.ganttproject.biz/free-gantt-chart-software)**. És una aplicació d'escriptori gratuïta i de codi obert per a Windows, macOS i Linux, i no requerix registre ni subscripció. Només s'admetrà una alternativa quan el professorat autoritze una adaptació tècnica o d'accessibilitat.
 
 ## Activitat 4. Recursos i pressupost
 

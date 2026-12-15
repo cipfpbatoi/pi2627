@@ -123,7 +123,7 @@ Per estimar una tasca, cal considerar:
 
 Un diagrama de Gantt representa les tasques sobre una línia temporal i permet mostrar duracions, dependències i fites. No substituïx el raonament: un cronograma visualment correcte pot continuar sent inviable si les estimacions o dependències no són realistes.
 
-Per crear-lo es pot utilitzar una taula, un full de càlcul o GanttProject. La [documentació oficial de GanttProject](https://docs.ganttproject.biz/) explica el funcionament de la ferramenta.
+En este curs es crearà amb **[GanttProject](https://www.ganttproject.biz/free-gantt-chart-software)**, una aplicació d'escriptori gratuïta i de codi obert per a Windows, macOS i Linux. No requerix compte ni subscripció. La [documentació oficial de GanttProject](https://docs.ganttproject.biz/) explica el funcionament de la ferramenta. Només s'admetrà una alternativa quan el professorat autoritze una adaptació tècnica o d'accessibilitat.
 
 ## 7. Recursos i pressupost
 

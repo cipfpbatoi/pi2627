@@ -6,7 +6,7 @@ Preparar un sistema de treball que permeta a una altra parella executar el pla i
 
 ## Què heu d'emplenar hui
 
-[Sessió 3](./imagenes/04/Sessió%203_%20Organitzar%20l’execució%20del%20projecte.png)
+[Sessió 3](./imagenes/04/sessio-3-organitzar-execucio-projecte.png)
 
 Reviseu l'apartat **6** i els esborranys, completeu els apartats **7 i 10–17**, i finalitzeu `pla-proves.md` i `pla-desplegament.md`. Deixeu preparades les issues, fites i tauler; executeu la prova de desplegament, completeu `traspassos/02-pla-a-prototip.md` i creeu `pla-v1.0` només després de l'acceptació docent.
 
@@ -23,7 +23,7 @@ No copieu tota la descripció en els quatre llocs. Useu el mateix identificador 
 
 ## 1. Passeu el tauler actual a treball executable
 
-[Organització](./imagenes/04/Organització%20de%20l’execució%20en%20equip.png)
+[Organització](./imagenes/04/organitzacio-execucio-equip.png)
 
 Reviseu cada targeta, fila o nota del tauler que ja teniu i decidiu:
 

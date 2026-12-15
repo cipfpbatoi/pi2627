@@ -10,7 +10,7 @@ En `docs/03-planificacio/pla-projecte.md`, completeu els apartats **5–6 i 8–
 
 Deixeu per a la sessió 3 el cronograma i les issues definitives, el traspàs i la versió `pla-v1.0`.
 
-[Resum visual de la sessió](./imagenes/04/Sessió%202_%20Ordenar%20i%20estimar.png)
+[Resum visual de la sessió](./imagenes/04/sessio-2-ordenar-estimar.png)
 
 [Com treballar en parella amb la IA](./imagenes/04/Pla%20de%20treball%20en%20equip%20amb%20IA.png)
 
